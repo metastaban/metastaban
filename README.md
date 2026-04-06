@@ -12,11 +12,11 @@
 class DataScientist:
     def __init__(self):
         self.name = "Mehmet Emin Taştaban"
-        self.role = "Tableau Instructor @ Clarusway"
+        self.role = "Open for new opportunities"
         self.languages = ["tr_TR", "en_US"]
         self.daily_tools = [".py", ".ipynb", ".twbx"]
         self.current_learning = "Full Stack Development with React & Node.js"
-        self.current_reading = "The Master Algorithm by Pedro Domingos"
+        self.current_reading = "Blood, Sweat, and Pixels by Jason Schreier"
         
     def say_hi(self):
         print("Thanks for dropping by! Let's connect and create something amazing!")
